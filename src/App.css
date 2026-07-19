@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'VT323', monospace;
+  background-color: #9bbc0f; /* vert Game Boy */
+  background-image: 
+    linear-gradient(rgba(0,0,0,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,0,0,0.05) 1px, transparent 1px);
+  background-size: 4px 4px;
+  min-height: 100vh;
+}
+
+/* ===== HEADER ===== */
+.header {
+  text-align: center;
+  padding: 32px 20px 24px;
+}
+
+.header h1 {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 28px;
+  color: #0f380f;
+  text-shadow: 3px 3px 0 #8bac0f;
+  letter-spacing: 2px;
+}
+
+.header p {
+  font-size: 20px;
+  color: #306230;
+  margin-top: 10px;
+}
+
+/* ===== BARRE DE RECHERCHE ===== */
+.barre-recherche {
+  display: block;
+  margin: 0 auto 20px;
+  max-width: 350px;
+  width: 90%;
+  padding: 12px 16px;
+  border: 3px solid #0f380f;
+  border-radius: 0;
+  font-family: 'VT323', monospace;
+  font-size: 18px;
+  background: #e0f0d0;
+  color: #0f380f;
+  outline: none;
+  box-shadow: 4px 4px 0 #0f380f;
+}
+
+.barre-recherche::placeholder {
+  color: #6b8c4a;
+}
+
+/* ===== BOUTONS DE FILTRE ===== */
+.filtres {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 32px;
+  padding: 0 20px;
+}
+
+.bouton-filtre {
+  padding: 10px 18px;
+  border: 3px solid #0f380f;
+  border-radius: 0;
+  background: #e0f0d0;
+  color: #0f380f;
+  cursor: pointer;
+  font-family: 'VT323', monospace;
+  font-size: 16px;
+  box-shadow: 3px 3px 0 #0f380f;
+  transition: all 0.1s ease;
+}
+
+.bouton-filtre:hover {
+  background: #c8e0a8;
+}
+
+.bouton-filtre:active {
+  transform: translate(3px, 3px);
+  box-shadow: none;
+}
+
+.bouton-filtre.actif {
+  background: #0f380f;
+  color: #9bbc0f;
+}
+
+/* ===== GRILLE DE CARTES ===== */
+.grille-pokemons {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px;
+  padding: 0 32px 60px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+/* ===== CARTE POKEMON ===== */
+.carte-pokemon {
+  position: relative;
+  background: #e0f0d0;
+  border: 4px solid #0f380f;
+  border-radius: 0;
+  padding: 20px 16px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 6px 6px 0 #0f380f;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.carte-pokemon:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 8px 8px 0 #0f380f;
+}
+
+.carte-pokemon:active {
+  transform: translate(4px, 4px);
+  box-shadow: 2px 2px 0 #0f380f;
+}
+
+.carte-pokemon img {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  image-rendering: pixelated; /* accentue le côté rétro sur les images */
+}
+
+.carte-pokemon h2 {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 13px;
+  color: #0f380f;
+  margin: 12px 0 8px;
+  line-height: 1.4;
+}
+
+.carte-pokemon p {
+  color: #306230;
+  font-size: 18px;
+  margin: 2px 0;
+}
+
+/* ===== BADGE DE TYPE ===== */
+.badge-type {
+  display: inline-block;
+  padding: 4px 12px;
+  border: 2px solid #0f380f;
+  border-radius: 0;
+  font-family: 'VT323', monospace;
+  font-size: 15px;
+  font-weight: 700;
+  margin: 6px 0;
+  text-transform: uppercase;
+}
+
+.badge-feu      { background: #ff6b35; color: #fff; }
+.badge-eau      { background: #4dabf7; color: #fff; }
+.badge-plante   { background: #51cf66; color: #0f380f; }
+.badge-electrik { background: #ffd43b; color: #0f380f; }
+.badge-roche    { background: #a1887f; color: #fff; }
+
+/* ===== LISTE DES ATTAQUES ===== */
+.carte-pokemon ul {
+  list-style: none;
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+}
+
+.carte-pokemon li {
+  background: #0f380f;
+  color: #9bbc0f;
+  font-size: 13px;
+  padding: 3px 8px;
+  border: 1px solid #0f380f;
+}
