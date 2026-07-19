@@ -1,16 +1,41 @@
-# React + Vite
+# Pokedex sur react
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Un Pokédex interactif développé en React, avec filtre par type, recherche par nom, et un design rétro gaming façon Game Boy.
 
-Currently, two official plugins are available:
+## Apercu
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![alt text](image.png)
 
-## React Compiler
+## Fonctionnalité
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Affichage de 25 Pokémon avec leurs caractéristiques (PV, attaques, type)
+- Filtrage par type (Feu, Eau, Plante, Électrik, Roche)
+- Recherche par nom en temps réel
+- Design rétro gaming (police pixel, palette Game Boy)
+- Interface responsive
 
-## Expanding the ESLint configuration
+## Technologie utlisé
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- CSS3 (animations, grid, design responsive)
+
+## Lancer le projet en local
+
+\`\`\`bash
+git clone https://github.com/dodo12681/pokedex-react-.git
+cd pokedex-react
+npm install
+npm run dev
+\`\`\`
+
+## Démo en ligne
+
+[Voir le projet en ligne] https://pokedex-react-five-delta.vercel.app
+
+## Ce que j'ai appris
+
+- Gestion d'état avec useState
+- Filtrage et transformation de données (filter, map)
+- Composition de composants React
+- Design CSS thématique
