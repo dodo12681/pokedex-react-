@@ -6,7 +6,7 @@
 
 body {
   font-family: 'VT323', monospace;
-  background-color: #9bbc0f; /* vert Game Boy */
+  background-color: #9bbc0f; 
   background-image: 
     linear-gradient(rgba(0,0,0,0.05) 1px, transparent 1px),
     linear-gradient(90deg, rgba(0,0,0,0.05) 1px, transparent 1px);
@@ -14,7 +14,7 @@ body {
   min-height: 100vh;
 }
 
-/* ===== HEADER ===== */
+
 .header {
   text-align: center;
   padding: 32px 20px 24px;
@@ -34,7 +34,7 @@ body {
   margin-top: 10px;
 }
 
-/* ===== BARRE DE RECHERCHE ===== */
+
 .barre-recherche {
   display: block;
   margin: 0 auto 20px;
@@ -55,7 +55,7 @@ body {
   color: #6b8c4a;
 }
 
-/* ===== BOUTONS DE FILTRE ===== */
+
 .filtres {
   display: flex;
   justify-content: center;
@@ -92,7 +92,7 @@ body {
   color: #9bbc0f;
 }
 
-/* ===== GRILLE DE CARTES ===== */
+
 .grille-pokemons {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
@@ -102,7 +102,7 @@ body {
   margin: 0 auto;
 }
 
-/* ===== CARTE POKEMON ===== */
+
 .carte-pokemon {
   position: relative;
   background: #e0f0d0;
@@ -129,7 +129,7 @@ body {
   width: 110px;
   height: 110px;
   object-fit: contain;
-  image-rendering: pixelated; /* accentue le côté rétro sur les images */
+  image-rendering: pixelated; 
 }
 
 .carte-pokemon h2 {
@@ -146,7 +146,7 @@ body {
   margin: 2px 0;
 }
 
-/* ===== BADGE DE TYPE ===== */
+
 .badge-type {
   display: inline-block;
   padding: 4px 12px;
@@ -165,7 +165,7 @@ body {
 .badge-electrik { background: #ffd43b; color: #0f380f; }
 .badge-roche    { background: #a1887f; color: #fff; }
 
-/* ===== LISTE DES ATTAQUES ===== */
+
 .carte-pokemon ul {
   list-style: none;
   margin-top: 10px;
